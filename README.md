@@ -69,4 +69,3 @@ The `Untitled9.ipynb` notebook performs the following key steps:
     *   Identifies the number of duplicate records with `.duplicated().sum()`. The analysis found **352,949** duplicate rows.
     *   Calculates descriptive statistics (mean, std, min, max, etc.) for the `Commission Earned` column using `.describe()`.
 
-[1] https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/82872623/cc227b6e-0bc0-42e2-80eb-c04a5d349ea9/Untitled9.ipynb
